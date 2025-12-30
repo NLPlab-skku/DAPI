@@ -1,1 +1,1 @@
-Ethics-skku.
+DAPI: Domain Adaptive Toxicity Probe Vector Intervention, for Fine-Grained Detoxification
